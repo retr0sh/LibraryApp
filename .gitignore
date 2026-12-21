@@ -1,0 +1,6 @@
+bin/
+obj/
+migrate.sql
+.vs/
+*.user
+*.suo
