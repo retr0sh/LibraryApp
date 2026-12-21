@@ -1,21 +1,3 @@
-## Среда
-
-- ОС: Windows 11
-- `dotnet --version`: 10.0.405
-- `dotnet ef --version`: Entity Framework Core .NET Command-line Tools 10.0.16
-- PostgreSQL: 17 в Docker (контейнер `library-pg`), порт 5433 (порт 5432 занят системным PostgreSQL 18)
-- `dotnet list package`:
-
-```text
-Проект "LibraryApp" содержит следующие ссылки на пакеты
-   [net10.0]: 
-   Пакет верхнего уровня                                          Запрошено   Разрешено
-   > Microsoft.EntityFrameworkCore.Design                         10.0.16     10.0.16  
-   > Microsoft.Extensions.Configuration.EnvironmentVariables      10.0.16     10.0.16  
-   > Microsoft.Extensions.Configuration.Json                      10.0.16     10.0.16  
-   > Npgsql.EntityFrameworkCore.PostgreSQL                        10.0.4      10.0.4   
-```
-
 ## 1. Первая миграция
 
 Вывод `dotnet ef migrations add InitialCreate`:
