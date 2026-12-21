@@ -1,6 +1,6 @@
 bin/
 obj/
-migrate.sql
 .vs/
+.idea/
 *.user
-*.suo
+migrate.sql
